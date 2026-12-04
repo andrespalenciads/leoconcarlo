@@ -1,0 +1,17 @@
+{
+  "name": "Leo con Carlo · Maríapaz",
+  "short_name": "Leo con Carlo",
+  "description": "Practica lectura y escritura en cursiva y letra normal.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FFF3E8",
+  "theme_color": "#E53935",
+  "lang": "es",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
